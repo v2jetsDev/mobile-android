@@ -1,0 +1,62 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Snapshot testing 1`] = `
+<View
+  testID="HEADING_WITH_TEXT"
+>
+  <Text
+    allowFontScaling={false}
+    numberOfLines={1}
+    style={
+      Array [
+        Object {
+          "fontFamily": "AcuminPro-Bold",
+        },
+        Object {
+          "color": "#131F30",
+          "fontSize": 27,
+        },
+        Object {
+          "lineHeight": 45,
+        },
+        Array [
+          undefined,
+          Object {
+            "fontSize": 32,
+          },
+        ],
+        false,
+      ]
+    }
+  >
+    Lorem Ipsum
+  </Text>
+  <Text
+    allowFontScaling={false}
+    numberOfLines={0}
+    style={
+      Array [
+        Object {
+          "fontFamily": "AcuminPro-Regular",
+        },
+        Object {
+          "color": "#131F30",
+          "fontSize": 27,
+        },
+        Object {
+          "lineHeight": 38,
+        },
+        Array [
+          undefined,
+          Object {
+            "fontSize": 27,
+          },
+        ],
+        false,
+      ]
+    }
+  >
+    Lipsum as it is sometimes known, is dummy text used in laying out print.
+  </Text>
+</View>
+`;

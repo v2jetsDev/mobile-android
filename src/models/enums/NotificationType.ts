@@ -1,0 +1,25 @@
+enum NotificationType {
+    QUOTATION_RECEIVED = 'flight-quote-request-received',
+    QUOTATION_READY = 'quotation-ready',
+    CONTRACT_READY = 'contract-ready-for-sign',
+    CONFIRMED = 'confirmed',
+    CREATED = 'created',
+    BOOKING_PRICE_QUOTE_RECEIVED = 'booking-price-quote-recevied',
+    BOOKING_CANCELLED = 'booking-canceled',
+    ADDITIONAL_QUOTES_APPROVED = 'flight-additional-quotes-approved',
+    ADDITIONAL_QUOTES_CANCELLED = 'flight-additional-quotes-cancelled',
+    BOOKING_CANCELLATION_SENT = 'booking-cancellation-request-sent',
+    CANCELLATION_REQUEST_APPROVED = 'cancellation-request-approved',
+    CANCELLATION_REQUEST_DENIED = 'cancellation-request-denied',
+    PAYMENT_REFUNDED = 'payment-refunded',
+    PAYMENT_HOLD = 'payment-hold',
+    PAYMENT_CHARGED = 'payment-charged',
+    BOOKING_PRICE_QUOTE_APPROVED = 'booking-price-quote-approved',
+    FLIGHT_PRICE_QUOTE_APPROVED = 'flight-additional-quotes-received',
+    BOOKING_CONFIRMED = 'booking-confirmed',
+    BOOKING_ARCHIVED = 'booking-archived',
+    UPDATE_PAYMENT = 'update-payment-method',
+    NEW_SUBSCRIBER = 'new-subscriber',
+}
+
+export default NotificationType

@@ -1,0 +1,38 @@
+{
+    "id": 3705,
+    "userId": 371,
+    "flightStatus": "on_time",
+    "bookingOption": "round_trip",
+    "ticketDetails": [
+        {
+            "id": 2683060,
+            "originFBO": "KTEB",
+            "originCity": "Tererboro, NJ",
+            "takeoffDate": "Sun, April 10, 2022",
+            "takeoffTime": "9:45 AM",
+            "destinationFBO": "KVNY",
+            "destinationCity": "Van Nuys, CA",
+            "landingDate": "Sun, April 10, 2022",
+            "landingTime": "11:56 AM",
+            "passengers": 8
+        },
+        {
+            "id": 2683061,
+            "originFBO": "KVNY",
+            "originCity": "Van Nuys, CA",
+            "takeoffDate": "Sun, April 10, 2022",
+            "takeoffTime": "8:00 PM",
+            "destinationFBO": "KTEB",
+            "destinationCity": "Tererboro, NJ",
+            "landingDate": "Sun, April 10, 2022",
+            "landingTime": "10:45 PM",
+            "passengers": 7
+        }
+    ],
+    "aircraftOptions": {
+        "aircraftId": 4543,
+        "name": "Citation X or similar",
+        "desc": "Super Midsize",
+        "regNumber": "N313JL"
+    }
+}

@@ -1,0 +1,26 @@
+{
+    "message": "success",
+    "data": [
+        {
+            "id": 1,
+            "title": "Flight Confirmed",
+            "message": "Your flight CX739 to KVNY, Van Nuys Airport is now confirmed.",
+            "time": "1 hour ago",
+            "is_read": 0
+        },
+        {
+            "id": 2,
+            "title": "Contract is ready for sign",
+            "message": "The contract of your upcoming trip is ready for signing.",
+            "time": "Apr 9, 2022",
+            "is_read": 1
+        },
+        {
+            "id": 3,
+            "title": "Price quotation is ready",
+            "message": "The price quotation of your upcoming trip is ready for review and approval.",
+            "time": "Apr 8, 2022",
+            "is_read": 1
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "ui",
+  "version": "0.0.1",
+  "devDependencies": {
+    "@types/react-native-snap-carousel": "^3.8.5"
+  }
+}

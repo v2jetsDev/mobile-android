@@ -1,0 +1,13 @@
+{
+    "message": "Fliers get successfully",
+    "data": [
+        {"id":1,"clientId":1,"firstName":"Worthington","lastName":"Ogilvy"},
+        {"id":2,"clientId":2,"firstName":"Nonnah","lastName":"Cardinale"},
+        {"id":3,"clientId":3,"firstName":"Anthe","lastName":"McKevin"},
+        {"id":4,"clientId":4,"firstName":"Trenton","lastName":"Falconar"},
+        {"id":5,"clientId":5,"firstName":"Kit","lastName":"De Banke"},
+        {"id":6,"clientId":6,"firstName":"Bertrand","lastName":"Yelden"},
+        {"id":7,"clientId":7,"firstName":"Tanitansy","lastName":"Maloney"},
+        {"id":8,"clientId":8,"firstName":"Stern","lastName":"Foy"}
+    ]
+}

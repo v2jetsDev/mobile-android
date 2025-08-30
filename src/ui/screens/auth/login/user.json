@@ -1,0 +1,13 @@
+{
+    "message": "User Login Sucessfully",
+    "data": {
+        "id": 1,
+        "roleName": "user",
+        "firstName": "John",
+        "lastName": "Cris",
+        "full_name": "John Cris",
+        "email": "john@gmail.com",
+        "mobileNumber": "321321321321",
+        "access_token": "v387y8923nbn543fdh24-b565453"
+    }
+}

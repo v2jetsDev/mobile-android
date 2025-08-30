@@ -1,0 +1,1237 @@
+{
+    "data": [
+        {
+            "value": "Afghanistan",
+            "text": "AF"
+        },
+
+        {
+            "value": "Aland Islands",
+            "text": "AX"
+        },
+
+        {
+            "value": "Albania",
+            "text": "AL"
+        },
+
+        {
+            "value": "Algeria",
+            "text": "DZ"
+        },
+
+        {
+            "value": "American Samoa",
+            "text": "AS"
+        },
+
+        {
+            "value": "Andorra",
+            "text": "AD"
+        },
+
+        {
+            "value": "Angola",
+            "text": "AO"
+        },
+
+        {
+            "value": "Anguilla",
+            "text": "AI"
+        },
+
+        {
+            "value": "Antarctica",
+            "text": "AQ"
+        },
+
+        {
+            "value": "Antigua And Barbuda",
+            "text": "AG"
+        },
+
+        {
+            "value": "Argentina",
+            "text": "AR"
+        },
+
+        {
+            "value": "Armenia",
+            "text": "AM"
+        },
+
+        {
+            "value": "Aruba",
+            "text": "AW"
+        },
+
+        {
+            "value": "Australia",
+            "text": "AU"
+        },
+
+        {
+            "value": "Austria",
+            "text": "AT"
+        },
+
+        {
+            "value": "Azerbaijan",
+            "text": "AZ"
+        },
+
+        {
+            "value": "The Bahamas",
+            "text": "BS"
+        },
+
+        {
+            "value": "Bahrain",
+            "text": "BH"
+        },
+
+        {
+            "value": "Bangladesh",
+            "text": "BD"
+        },
+
+        {
+            "value": "Barbados",
+            "text": "BB"
+        },
+
+        {
+            "value": "Belarus",
+            "text": "BY"
+        },
+
+        {
+            "value": "Belgium",
+            "text": "BE"
+        },
+
+        {
+            "value": "Belize",
+            "text": "BZ"
+        },
+
+        {
+            "value": "Benin",
+            "text": "BJ"
+        },
+
+        {
+            "value": "Bermuda",
+            "text": "BM"
+        },
+
+        {
+            "value": "Bhutan",
+            "text": "BT"
+        },
+
+        {
+            "value": "Bolivia",
+            "text": "BO"
+        },
+
+        {
+            "value": "Bosnia and Herzegovina",
+            "text": "BA"
+        },
+
+        {
+            "value": "Botswana",
+            "text": "BW"
+        },
+
+        {
+            "value": "Bouvet Island",
+            "text": "BV"
+        },
+
+        {
+            "value": "Brazil",
+            "text": "BR"
+        },
+
+        {
+            "value": "British Indian Ocean Territory",
+            "text": "IO"
+        },
+
+        {
+            "value": "Brunei",
+            "text": "BN"
+        },
+
+        {
+            "value": "Bulgaria",
+            "text": "BG"
+        },
+
+        {
+            "value": "Burkina Faso",
+            "text": "BF"
+        },
+
+        {
+            "value": "Burundi",
+            "text": "BI"
+        },
+
+        {
+            "value": "Cambodia",
+            "text": "KH"
+        },
+
+        {
+            "value": "Cameroon",
+            "text": "CM"
+        },
+
+        {
+            "value": "Canada",
+            "text": "CA"
+        },
+
+        {
+            "value": "Cape Verde",
+            "text": "CV"
+        },
+
+        {
+            "value": "Cayman Islands",
+            "text": "KY"
+        },
+
+        {
+            "value": "Central African Republic",
+            "text": "CF"
+        },
+
+        {
+            "value": "Chad",
+            "text": "TD"
+        },
+
+        {
+            "value": "Chile",
+            "text": "CL"
+        },
+
+        {
+            "value": "China",
+            "text": "CN"
+        },
+
+        {
+            "value": "Christmas Island",
+            "text": "CX"
+        },
+
+        {
+            "value": "Cocos (Keeling) Islands",
+            "text": "CC"
+        },
+
+        {
+            "value": "Colombia",
+            "text": "CO"
+        },
+
+        {
+            "value": "Comoros",
+            "text": "KM"
+        },
+
+        {
+            "value": "Congo",
+            "text": "CG"
+        },
+
+        {
+            "value": "The Democratic Republic Of Congo",
+            "text": "CD"
+        },
+
+        {
+            "value": "Cook Islands",
+            "text": "CK"
+        },
+
+        {
+            "value": "Costa Rica",
+            "text": "CR"
+        },
+
+        {
+            "value": "Cote D'Ivoire (Ivory Coast)",
+            "text": "CI"
+        },
+
+        {
+            "value": "Croatia (Hrvatska)",
+            "text": "HR"
+        },
+
+        {
+            "value": "Cuba",
+            "text": "CU"
+        },
+
+        {
+            "value": "Cyprus",
+            "text": "CY"
+        },
+
+        {
+            "value": "Czech Republic",
+            "text": "CZ"
+        },
+
+        {
+            "value": "Denmark",
+            "text": "DK"
+        },
+
+        {
+            "value": "Djibouti",
+            "text": "DJ"
+        },
+
+        {
+            "value": "Dominica",
+            "text": "DM"
+        },
+
+        {
+            "value": "Dominican Republic",
+            "text": "DO"
+        },
+
+        {
+            "value": "East Timor",
+            "text": "TL"
+        },
+
+        {
+            "value": "Ecuador",
+            "text": "EC"
+        },
+
+        {
+            "value": "Egypt",
+            "text": "EG"
+        },
+
+        {
+            "value": "El Salvador",
+            "text": "SV"
+        },
+
+        {
+            "value": "Equatorial Guinea",
+            "text": "GQ"
+        },
+
+        {
+            "value": "Eritrea",
+            "text": "ER"
+        },
+
+        {
+            "value": "Estonia",
+            "text": "EE"
+        },
+
+        {
+            "value": "Ethiopia",
+            "text": "ET"
+        },
+
+        {
+            "value": "Falkland Islands",
+            "text": "FK"
+        },
+
+        {
+            "value": "Faroe Islands",
+            "text": "FO"
+        },
+
+        {
+            "value": "Fiji Islands",
+            "text": "FJ"
+        },
+
+        {
+            "value": "Finland",
+            "text": "FI"
+        },
+
+        {
+            "value": "France",
+            "text": "FR"
+        },
+
+        {
+            "value": "French Guiana",
+            "text": "GF"
+        },
+
+        {
+            "value": "French Polynesia",
+            "text": "PF"
+        },
+
+        {
+            "value": "French Southern Territories",
+            "text": "TF"
+        },
+
+        {
+            "value": "Gabon",
+            "text": "GA"
+        },
+
+        {
+            "value": "The Gambia",
+            "text": "GM"
+        },
+
+        {
+            "value": "Georgia",
+            "text": "GE"
+        },
+
+        {
+            "value": "Germany",
+            "text": "DE"
+        },
+
+        {
+            "value": "Ghana",
+            "text": "GH"
+        },
+
+        {
+            "value": "Gibraltar",
+            "text": "GI"
+        },
+
+        {
+            "value": "Greece",
+            "text": "GR"
+        },
+
+        {
+            "value": "Greenland",
+            "text": "GL"
+        },
+
+        {
+            "value": "Grenada",
+            "text": "GD"
+        },
+
+        {
+            "value": "Guadeloupe",
+            "text": "GP"
+        },
+
+        {
+            "value": "Guam",
+            "text": "GU"
+        },
+
+        {
+            "value": "Guatemala",
+            "text": "GT"
+        },
+
+        {
+            "value": "Guernsey and Alderney",
+            "text": "GG"
+        },
+
+        {
+            "value": "Guinea",
+            "text": "GN"
+        },
+
+        {
+            "value": "Guinea-Bissau",
+            "text": "GW"
+        },
+
+        {
+            "value": "Guyana",
+            "text": "GY"
+        },
+
+        {
+            "value": "Haiti",
+            "text": "HT"
+        },
+
+        {
+            "value": "Heard and McDonald Islands",
+            "text": "HM"
+        },
+
+        {
+            "value": "Honduras",
+            "text": "HN"
+        },
+
+        {
+            "value": "Hong Kong S.A.R.",
+            "text": "HK"
+        },
+
+        {
+            "value": "Hungary",
+            "text": "HU"
+        },
+
+        {
+            "value": "Iceland",
+            "text": "IS"
+        },
+
+        {
+            "value": "India",
+            "text": "IN"
+        },
+
+        {
+            "value": "Indonesia",
+            "text": "ID"
+        },
+
+        {
+            "value": "Iran",
+            "text": "IR"
+        },
+
+        {
+            "value": "Iraq",
+            "text": "IQ"
+        },
+
+        {
+            "value": "Ireland",
+            "text": "IE"
+        },
+
+        {
+            "value": "Israel",
+            "text": "IL"
+        },
+
+        {
+            "value": "Italy",
+            "text": "IT"
+        },
+
+        {
+            "value": "Jamaica",
+            "text": "JM"
+        },
+
+        {
+            "value": "Japan",
+            "text": "JP"
+        },
+
+        {
+            "value": "Jersey",
+            "text": "JE"
+        },
+
+        {
+            "value": "Jordan",
+            "text": "JO"
+        },
+
+        {
+            "value": "Kazakhstan",
+            "text": "KZ"
+        },
+
+        {
+            "value": "Kenya",
+            "text": "KE"
+        },
+
+        {
+            "value": "Kiribati",
+            "text": "KI"
+        },
+
+        {
+            "value": "Korea North",
+            "text": "KP"
+        },
+
+        {
+            "value": "Korea South",
+            "text": "KR"
+        },
+
+        {
+            "value": "Kuwait",
+            "text": "KW"
+        },
+
+        {
+            "value": "Kyrgyzstan",
+            "text": "KG"
+        },
+
+        {
+            "value": "Laos",
+            "text": "LA"
+        },
+
+        {
+            "value": "Latvia",
+            "text": "LV"
+        },
+
+        {
+            "value": "Lebanon",
+            "text": "LB"
+        },
+
+        {
+            "value": "Lesotho",
+            "text": "LS"
+        },
+
+        {
+            "value": "Liberia",
+            "text": "LR"
+        },
+
+        {
+            "value": "Libya",
+            "text": "LY"
+        },
+
+        {
+            "value": "Liechtenstein",
+            "text": "LI"
+        },
+
+        {
+            "value": "Lithuania",
+            "text": "LT"
+        },
+
+        {
+            "value": "Luxembourg",
+            "text": "LU"
+        },
+
+        {
+            "value": "Macau S.A.R.",
+            "text": "MO"
+        },
+
+        {
+            "value": "Macedonia",
+            "text": "MK"
+        },
+
+        {
+            "value": "Madagascar",
+            "text": "MG"
+        },
+
+        {
+            "value": "Malawi",
+            "text": "MW"
+        },
+
+        {
+            "value": "Malaysia",
+            "text": "MY"
+        },
+
+        {
+            "value": "Maldives",
+            "text": "MV"
+        },
+
+        {
+            "value": "Mali",
+            "text": "ML"
+        },
+
+        {
+            "value": "Malta",
+            "text": "MT"
+        },
+
+        {
+            "value": "Man (Isle of)",
+            "text": "IM"
+        },
+
+        {
+            "value": "Marshall Islands",
+            "text": "MH"
+        },
+
+        {
+            "value": "Martinique",
+            "text": "MQ"
+        },
+
+        {
+            "value": "Mauritania",
+            "text": "MR"
+        },
+
+        {
+            "value": "Mauritius",
+            "text": "MU"
+        },
+
+        {
+            "value": "Mayotte",
+            "text": "YT"
+        },
+
+        {
+            "value": "Mexico",
+            "text": "MX"
+        },
+
+        {
+            "value": "Micronesia",
+            "text": "FM"
+        },
+
+        {
+            "value": "Moldova",
+            "text": "MD"
+        },
+
+        {
+            "value": "Monaco",
+            "text": "MC"
+        },
+
+        {
+            "value": "Mongolia",
+            "text": "MN"
+        },
+
+        {
+            "value": "Montenegro",
+            "text": "ME"
+        },
+
+        {
+            "value": "Montserrat",
+            "text": "MS"
+        },
+
+        {
+            "value": "Morocco",
+            "text": "MA"
+        },
+
+        {
+            "value": "Mozambique",
+            "text": "MZ"
+        },
+
+        {
+            "value": "Myanmar",
+            "text": "MM"
+        },
+
+        {
+            "value": "Namibia",
+            "text": "NA"
+        },
+
+        {
+            "value": "Nauru",
+            "text": "NR"
+        },
+
+        {
+            "value": "Nepal",
+            "text": "NP"
+        },
+
+        {
+            "value": "Netherlands Antilles",
+            "text": "AN"
+        },
+
+        {
+            "value": "Netherlands",
+            "text": "NL"
+        },
+
+        {
+            "value": "New Caledonia",
+            "text": "NC"
+        },
+
+        {
+            "value": "New Zealand",
+            "text": "NZ"
+        },
+
+        {
+            "value": "Nicaragua",
+            "text": "NI"
+        },
+
+        {
+            "value": "Niger",
+            "text": "NE"
+        },
+
+        {
+            "value": "Nigeria",
+            "text": "NG"
+        },
+
+        {
+            "value": "Niue",
+            "text": "NU"
+        },
+
+        {
+            "value": "Norfolk Island",
+            "text": "NF"
+        },
+
+        {
+            "value": "Northern Mariana Islands",
+            "text": "MP"
+        },
+
+        {
+            "value": "Norway",
+            "text": "NO"
+        },
+
+        {
+            "value": "Oman",
+            "text": "OM"
+        },
+
+        {
+            "value": "Pakistan",
+            "text": "PK"
+        },
+
+        {
+            "value": "Palau",
+            "text": "PW"
+        },
+
+        {
+            "value": "Palestinian Territory Occupied",
+            "text": "PS"
+        },
+
+        {
+            "value": "Panama",
+            "text": "PA"
+        },
+
+        {
+            "value": "Papua new Guinea",
+            "text": "PG"
+        },
+
+        {
+            "value": "Paraguay",
+            "text": "PY"
+        },
+
+        {
+            "value": "Peru",
+            "text": "PE"
+        },
+
+        {
+            "value": "Philippines",
+            "text": "PH"
+        },
+
+        {
+            "value": "Pitcairn Island",
+            "text": "PN"
+        },
+
+        {
+            "value": "Poland",
+            "text": "PL"
+        },
+
+        {
+            "value": "Portugal",
+            "text": "PT"
+        },
+
+        {
+            "value": "Puerto Rico",
+            "text": "PR"
+        },
+
+        {
+            "value": "Qatar",
+            "text": "QA"
+        },
+
+        {
+            "value": "Reunion",
+            "text": "RE"
+        },
+
+        {
+            "value": "Romania",
+            "text": "RO"
+        },
+
+        {
+            "value": "Russia",
+            "text": "RU"
+        },
+
+        {
+            "value": "Rwanda",
+            "text": "RW"
+        },
+
+        {
+            "value": "Saint Helena",
+            "text": "SH"
+        },
+
+        {
+            "value": "Saint Kitts And Nevis",
+            "text": "KN"
+        },
+
+        {
+            "value": "Saint Lucia",
+            "text": "LC"
+        },
+
+        {
+            "value": "Saint Pierre and Miquelon",
+            "text": "PM"
+        },
+
+        {
+            "value": "Saint Vincent And The Grenadines",
+            "text": "VC"
+        },
+
+        {
+            "value": "Saint-Barthelemy",
+            "text": "BL"
+        },
+
+        {
+            "value": "Saint-Martin (French part)",
+            "text": "MF"
+        },
+
+        {
+            "value": "Samoa",
+            "text": "WS"
+        },
+
+        {
+            "value": "San Marino",
+            "text": "SM"
+        },
+
+        {
+            "value": "Sao Tome and Principe",
+            "text": "ST"
+        },
+
+        {
+            "value": "Saudi Arabia",
+            "text": "SA"
+        },
+
+        {
+            "value": "Senegal",
+            "text": "SN"
+        },
+
+        {
+            "value": "Serbia",
+            "text": "RS"
+        },
+
+        {
+            "value": "Seychelles",
+            "text": "SC"
+        },
+
+        {
+            "value": "Sierra Leone",
+            "text": "SL"
+        },
+
+        {
+            "value": "Singapore",
+            "text": "SG"
+        },
+
+        {
+            "value": "Slovakia",
+            "text": "SK"
+        },
+
+        {
+            "value": "Slovenia",
+            "text": "SI"
+        },
+
+        {
+            "value": "Solomon Islands",
+            "text": "SB"
+        },
+
+        {
+            "value": "Somalia",
+            "text": "SO"
+        },
+
+        {
+            "value": "South Africa",
+            "text": "ZA"
+        },
+
+        {
+            "value": "South Georgia",
+            "text": "GS"
+        },
+
+        {
+            "value": "South Sudan",
+            "text": "SS"
+        },
+
+        {
+            "value": "Spain",
+            "text": "ES"
+        },
+
+        {
+            "value": "Sri Lanka",
+            "text": "LK"
+        },
+
+        {
+            "value": "Sudan",
+            "text": "SD"
+        },
+
+        {
+            "value": "Suriname",
+            "text": "SR"
+        },
+
+        {
+            "value": "Svalbard And Jan Mayen Islands",
+            "text": "SJ"
+        },
+
+        {
+            "value": "Swaziland",
+            "text": "SZ"
+        },
+
+        {
+            "value": "Sweden",
+            "text": "SE"
+        },
+
+        {
+            "value": "Switzerland",
+            "text": "CH"
+        },
+
+        {
+            "value": "Syria",
+            "text": "SY"
+        },
+
+        {
+            "value": "Taiwan",
+            "text": "TW"
+        },
+
+        {
+            "value": "Tajikistan",
+            "text": "TJ"
+        },
+
+        {
+            "value": "Tanzania",
+            "text": "TZ"
+        },
+
+        {
+            "value": "Thailand",
+            "text": "TH"
+        },
+
+        {
+            "value": "Togo",
+            "text": "TG"
+        },
+
+        {
+            "value": "Tokelau",
+            "text": "TK"
+        },
+
+        {
+            "value": "Tonga",
+            "text": "TO"
+        },
+        {
+            "value": "Tunisia",
+            "text": "TN"
+        },
+
+        {
+            "value": "Turkey",
+            "text": "TR"
+        },
+
+        {
+            "value": "Turkmenistan",
+            "text": "TM"
+        },
+
+        {
+            "value": "Turks And Caicos Islands",
+            "text": "TC"
+        },
+
+        {
+            "value": "Tuvalu",
+            "text": "TV"
+        },
+
+        {
+            "value": "Uganda",
+            "text": "UG"
+        },
+
+        {
+            "value": "Ukraine",
+            "text": "UA"
+        },
+
+        {
+            "value": "United Arab Emirates",
+            "text": "AE"
+        },
+
+        {
+            "value": "United Kingdom",
+            "text": "GB"
+        },
+
+        {
+            "value": "United States",
+            "text": "US"
+        },
+
+        {
+            "value": "United States Minor Outlying Islands",
+            "text": "UM"
+        },
+
+        {
+            "value": "Uruguay",
+            "text": "UY"
+        },
+
+        {
+            "value": "Uzbekistan",
+            "text": "UZ"
+        },
+
+        {
+            "value": "Vanuatu",
+            "text": "VU"
+        },
+
+        {
+            "value": "Vatican City State (Holy See)",
+            "text": "VA"
+        },
+
+        {
+            "value": "Venezuela",
+            "text": "VE"
+        },
+
+        {
+            "value": "Vietnam",
+            "text": "VN"
+        },
+
+        {
+            "value": "Virgin Islands (British)",
+            "text": "VG"
+        },
+
+        {
+            "value": "Virgin Islands (US)",
+            "text": "VI"
+        },
+
+        {
+            "value": "Wallis And Futuna Islands",
+            "text": "WF"
+        },
+
+        {
+            "value": "Western Sahara",
+            "text": "EH"
+        },
+
+        {
+            "value": "Yemen",
+            "text": "YE"
+        },
+
+        {
+            "value": "Zambia",
+            "text": "ZM"
+        },
+
+        {
+            "value": "Zimbabwe",
+            "text": "ZW"
+        },
+
+        {
+            "value": "Not available",
+            "text": ""
+        }
+    ]
+}

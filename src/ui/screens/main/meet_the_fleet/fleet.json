@@ -1,0 +1,125 @@
+{
+    "message": "Fleet get successfully",
+    "data": [
+        {
+            "id": 1,
+            "aircraftClassName": "Turbo prop",
+            "name": "King air 350",
+            "photoURLs": ["A", "B", "C"],
+            "range": "2.5-3.0 Hours",
+            "description": "Configured to fit up to eight passengers with ease, the King Air 350 business aircraft is spacious, comfortable and luxurious. With strategically placed vibration absorbers, cabin noise is significantly reduced, allowing for a more restful flight.  Compact and economical, the King Air 350 is perfect for shorter flights, able to utilize small, convenient airports with the utmost of safety. ",
+            "subTitle": "THE QUIET KING OF THE SKIES",
+            "passengerCapacity": "6-8",
+            "maxSpeed": "360 MPH",
+            "cabinDimensions": "4.8 H 4.5 W 19.5 L"
+        },
+        {
+            "id": 2,
+            "aircraftClassName": "Turbo prop",
+            "name": "Pilatus pc-12",
+            "photoURLs": ["B", "A", "C"],
+            "range": "2.5-3.0 Hours",
+            "description": "Configured to fit up to eight passengers with ease, the King Air 350 business aircraft is spacious, comfortable and luxurious. With strategically placed vibration absorbers, cabin noise is significantly reduced, allowing for a more restful flight.  Compact and economical, the King Air 350 is perfect for shorter flights, able to utilize small, convenient airports with the utmost of safety. ",
+            "subTitle": "THE QUIET KING OF THE SKIES",
+            "passengerCapacity": "6-8",
+            "maxSpeed": "360 MPH",
+            "cabinDimensions": "4.8 H 4.5 W 19.5 L"
+        },
+        {
+            "id": 3,
+            "aircraftClassName": "Light jet",
+            "name": "Lear 45xr",
+            "photoURLs": ["C", "A", "C"],
+            "range": "2.5-3.0 Hours",
+            "description": "Configured to fit up to eight passengers with ease, the King Air 350 business aircraft is spacious, comfortable and luxurious. With strategically placed vibration absorbers, cabin noise is significantly reduced, allowing for a more restful flight.  Compact and economical, the King Air 350 is perfect for shorter flights, able to utilize small, convenient airports with the utmost of safety. ",
+            "subTitle": "THE QUIET KING OF THE SKIES",
+            "passengerCapacity": "6-8",
+            "maxSpeed": "360 MPH",
+            "cabinDimensions": "4.8 H 4.5 W 19.5 L"
+        },
+        {
+            "id": 4,
+            "aircraftClassName": "Light jet",
+            "name": "Citation cj3",
+            "photoURLs": ["E", "A", "C"],
+            "range": "2.5-3.0 Hours",
+            "description": "Configured to fit up to eight passengers with ease, the King Air 350 business aircraft is spacious, comfortable and luxurious. With strategically placed vibration absorbers, cabin noise is significantly reduced, allowing for a more restful flight.  Compact and economical, the King Air 350 is perfect for shorter flights, able to utilize small, convenient airports with the utmost of safety. ",
+            "subTitle": "THE QUIET KING OF THE SKIES",
+            "passengerCapacity": "6-8",
+            "maxSpeed": "360 MPH",
+            "cabinDimensions": "4.8 H 4.5 W 19.5 L"
+        },
+        {
+            "id": 5,
+            "aircraftClassName": "Light jet",
+            "name": "Hawker 400xp",
+            "photoURLs": ["F", "A", "C"],
+            "range": "2.5-3.0 Hours",
+            "description": "Configured to fit up to eight passengers with ease, the King Air 350 business aircraft is spacious, comfortable and luxurious. With strategically placed vibration absorbers, cabin noise is significantly reduced, allowing for a more restful flight.  Compact and economical, the King Air 350 is perfect for shorter flights, able to utilize small, convenient airports with the utmost of safety. ",
+            "subTitle": "THE QUIET KING OF THE SKIES",
+            "passengerCapacity": "6-8",
+            "maxSpeed": "360 MPH",
+            "cabinDimensions": "4.8 H 4.5 W 19.5 L"
+        },
+        {
+            "id": 6,
+            "aircraftClassName": "Midsize",
+            "name": "Lear 60XR",
+            "photoURLs": ["G", "A", "C"],
+            "range": "2.5-3.0 Hours",
+            "description": "Configured to fit up to eight passengers with ease, the King Air 350 business aircraft is spacious, comfortable and luxurious. With strategically placed vibration absorbers, cabin noise is significantly reduced, allowing for a more restful flight.  Compact and economical, the King Air 350 is perfect for shorter flights, able to utilize small, convenient airports with the utmost of safety. ",
+            "subTitle": "THE QUIET KING OF THE SKIES",
+            "passengerCapacity": "6-8",
+            "maxSpeed": "360 MPH",
+            "cabinDimensions": "4.8 H 4.5 W 19.5 L"
+        },
+        {
+            "id": 7,
+            "aircraftClassName": "Midsize",
+            "name": "Hawker 800xp/900xp",
+            "photoURLs": ["H", "A", "C"],
+            "range": "2.5-3.0 Hours",
+            "description": "Configured to fit up to eight passengers with ease, the King Air 350 business aircraft is spacious, comfortable and luxurious. With strategically placed vibration absorbers, cabin noise is significantly reduced, allowing for a more restful flight.  Compact and economical, the King Air 350 is perfect for shorter flights, able to utilize small, convenient airports with the utmost of safety. ",
+            "subTitle": "THE QUIET KING OF THE SKIES",
+            "passengerCapacity": "6-8",
+            "maxSpeed": "360 MPH",
+            "cabinDimensions": "4.8 H 4.5 W 19.5 L"
+        },
+        {
+            "id": 8,
+            "aircraftClassName": "Midsize",
+            "name": "Citation excel",
+            "photoURLs": ["I", "A", "C"],
+            "range": "2.5-3.0 Hours",
+            "description": "Configured to fit up to eight passengers with ease, the King Air 350 business aircraft is spacious, comfortable and luxurious. With strategically placed vibration absorbers, cabin noise is significantly reduced, allowing for a more restful flight.  Compact and economical, the King Air 350 is perfect for shorter flights, able to utilize small, convenient airports with the utmost of safety. ",
+            "subTitle": "THE QUIET KING OF THE SKIES",
+            "passengerCapacity": "6-8",
+            "maxSpeed": "360 MPH",
+            "cabinDimensions": "4.8 H 4.5 W 19.5 L"
+        },
+        {
+            "id": 9,
+            "aircraftClassName": "Midsize",
+            "name": "Gulfstream g150",
+            "photoURLs": ["B", "A", "C"],
+            "range": "2.5-3.0 Hours",
+            "description": "Configured to fit up to eight passengers with ease, the King Air 350 business aircraft is spacious, comfortable and luxurious. With strategically placed vibration absorbers, cabin noise is significantly reduced, allowing for a more restful flight.  Compact and economical, the King Air 350 is perfect for shorter flights, able to utilize small, convenient airports with the utmost of safety. ",
+            "subTitle": "THE QUIET KING OF THE SKIES",
+            "passengerCapacity": "6-8",
+            "maxSpeed": "360 MPH",
+            "cabinDimensions": "4.8 H 4.5 W 19.5 L"
+        },
+        {
+            "id": 9,
+            "aircraftClassName": "Super mid",
+            "name": "Gulfstream g200",
+            "photoURLs": ["A", "A", "C"],
+            "range": "2.5-3.0 Hours",
+            "description": "Configured to fit up to eight passengers with ease, the King Air 350 business aircraft is spacious, comfortable and luxurious. With strategically placed vibration absorbers, cabin noise is significantly reduced, allowing for a more restful flight.  Compact and economical, the King Air 350 is perfect for shorter flights, able to utilize small, convenient airports with the utmost of safety. ",
+            "subTitle": "THE QUIET KING OF THE SKIES",
+            "passengerCapacity": "6-8",
+            "maxSpeed": "360 MPH",
+            "cabinDimensions": "4.8 H 4.5 W 19.5 L"
+        }
+    ]
+}

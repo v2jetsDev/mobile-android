@@ -1,0 +1,47 @@
+{
+    "message": "Get airport successfully",
+    "data": [
+        {
+            "name": "King Country International Airport",
+            "airportIdentifier": "KBFI (BFI)",
+            "city": "Seattle",
+            "state": "WA",
+            "country": "US"
+        },
+        {
+            "name": "Seattle Tacoma International Airport",
+            "airportIdentifier": "KSEA (SEA)",
+            "city": "Seattle",
+            "state": "WA",
+            "country": "US"
+        },
+        {
+            "name": "Snohomish Country Plaine Field",
+            "airportIdentifier": "KPAE (PAE)",
+            "city": "Seattle",
+            "state": "WA",
+            "country": "US"
+        },
+        {
+            "name": "Bremerton National",
+            "airportIdentifier": "KPWT (PWT)",
+            "city": "Seattle",
+            "state": "WA",
+            "country": "US"
+        },
+        {
+            "name": "Salton Sea",
+            "airportIdentifier": "KSEA (SEA)",
+            "city": "Salton City",
+            "state": "CA",
+            "country": "US"
+        },
+        {
+            "name": "North Seal River",
+            "airportIdentifier": "CEG8",
+            "city": "North Seal River",
+            "state": "CA",
+            "country": "CA"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "message": "Get payment options successfully",
+    "data": [
+        {
+            "title": "Credit Card + textToReplace",
+            "description": "By selecting this option, you agree to pay V2 Jets amountToReplace + cardFeeToReplace to your selected credit card below. You authorize V2 Jets to place this charge on the Credit Card below which is the total amount of the flight charge plus a cardFeeToReplace administrative fee.",
+            "key": "credit-card"
+        },
+        {
+            "title": "CC Hold + Wire Payment",
+            "description": "By selecting this option, you agree to pay amountToReplace via wire transfer at least 7 days prior to your trip date. You also authorize V2 Jets to place a hold on the Credit Card below for amountToReplace + cardFeeToReplace, which is the total amount of the flight charge plus a cardFeeToReplace administrative fee. If V2 Jets does not receive payment within 7 days of the departure date, you authorize V2 Jets to charge amountToReplace plus cardFeeToReplace to the credit card listed below.",
+            "key": "wire-transfer"
+        },
+        {
+            "title": "CC Hold + Check",
+            "description": "By selecting this option, you agree to pay amountToReplace via check at least 7 days prior to your departure date. You authorize V2 Jets to place a hold on the Credit Card below for amountToReplace + cardFeeToReplace which is the total amount of the flight charge plus a cardFeeToReplace administrative fee. If V2 Jets does not receive the check within 7 days of your departure date, you authorize V2 Jets to charge amountToReplace + cardFeeToReplace to the credit card listed below.",
+            "key": "check"
+        }
+    ]
+}

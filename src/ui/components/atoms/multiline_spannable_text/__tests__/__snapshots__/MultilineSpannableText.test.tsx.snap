@@ -1,0 +1,85 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Snapshot testing 1`] = `
+<View
+  testID="SPANNABLE_TEXT"
+>
+  <Text
+    allowFontScaling={false}
+    numberOfLines={0}
+  >
+    <Text
+      allowFontScaling={false}
+      numberOfLines={1}
+      style={
+        Array [
+          Object {
+            "fontFamily": "AcuminPro-Regular",
+          },
+          Object {
+            "color": "#131F30",
+            "fontSize": 27,
+          },
+          Object {
+            "lineHeight": 38,
+          },
+          Object {
+            "fontWeight": "normal",
+          },
+          false,
+        ]
+      }
+    >
+      Male
+    </Text>
+    <Text
+      allowFontScaling={false}
+      numberOfLines={1}
+      style={
+        Array [
+          Object {
+            "fontFamily": "AcuminPro-Regular",
+          },
+          Object {
+            "color": "#131F30",
+            "fontSize": 27,
+          },
+          Object {
+            "lineHeight": 38,
+          },
+          Object {
+            "fontWeight": "bold",
+          },
+          false,
+        ]
+      }
+    >
+      Female
+    </Text>
+    <Text
+      allowFontScaling={false}
+      numberOfLines={1}
+      style={
+        Array [
+          Object {
+            "fontFamily": "AcuminPro-Regular",
+          },
+          Object {
+            "color": "#131F30",
+            "fontSize": 27,
+          },
+          Object {
+            "lineHeight": 38,
+          },
+          Object {
+            "fontWeight": "normal",
+          },
+          false,
+        ]
+      }
+    >
+      Others
+    </Text>
+  </Text>
+</View>
+`;
