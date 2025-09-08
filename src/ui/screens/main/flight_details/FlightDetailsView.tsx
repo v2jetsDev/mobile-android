@@ -49,6 +49,7 @@ import { useAppSelector } from 'hooks/redux'
 import { RootState } from 'stores/store'
 import { useNavigation } from '@react-navigation/native'
 import { FlightDetailsNavigation } from 'ui/components/organisms/Item_booking/ItemBooking'
+import { Text, Linking } from 'react-native';
 
 type Props = {
     onAddPassenger: (flightId?: number, updatedFliers?: Flier[]) => void
@@ -110,6 +111,8 @@ const FlightDetailsView: FC<Props> = ({
     const isSubcribeBooking =
         flightDetailsData?.clientId !== user?.id &&
         flightDetailsData?.clientId !== client?.clientId
+
+    const noteLink = 'https://www.tsa.gov/real-id';
     useEffect(() => {
         if (!showLoader) {
             setRefreshing(false)
@@ -313,6 +316,10 @@ const FlightDetailsView: FC<Props> = ({
     longitude: -74.0060,
   };
 
+  const openNoteLink = () => {
+        Linking.openURL(noteLink);
+    }
+
     return (
         <>
             <Screen style={styles.container} requiresSafeArea={false}>
@@ -367,7 +374,7 @@ const FlightDetailsView: FC<Props> = ({
                         />
                         }
 
-                        <AppLabel
+                        {/* <AppLabel
                             text={
                                 pendingFlight?.length
                                     ? pendingFlight?.[0]?.aircraftName
@@ -376,7 +383,7 @@ const FlightDetailsView: FC<Props> = ({
                             }
                             textType={TEXT_TYPE.SEMI_BOLD}
                             style={styles.aircraftLabel}
-                        />
+                        /> */}
                     </View>
                     {flightDetailsData?.bookingFlight?.map((item, index) => {
                         return (
@@ -669,8 +676,14 @@ const FlightDetailsView: FC<Props> = ({
                             </Pressable>
                         </>
                     )}
+                    <View>
+                               {/* Note text added */}
+            <Text style={styles.noteText}>
+                Please note beginning on May 7th, 2025 that a REAL ID-compliant identification will be required for all passengers boarding a Charter flight. Failure to present a REAL ID-compliant identification may be denied boarding. For more information on this, please visit:&nbsp;
+                <Text onPress={openNoteLink} style={styles.noteLink}>REAL ID | Transportation Security Administration</Text>
+            </Text>
+                    </View>
                 </ScrollView>
-                
             </Screen>
             {showAdditionalDetail.shouldShow && (
                 <AdditionalDetailsController
@@ -721,6 +734,16 @@ const styles = StyleSheet.create({
         fontSize: FONT_SIZE._2xs,
         color: COLORS.black,
         marginTop: SPACE._2xl,
+    },
+    noteText: {
+        fontStyle: 'italic',
+        fontSize: 14
+    },
+    noteLink: {
+        paddingLeft: 5,
+        fontStyle: 'italic',
+        fontSize: 14,
+        textDecorationLine: 'underline'
     },
     scrollView: { flexGrow: 1, paddingBottom: SPACE.lg },
     underlinedText: {
